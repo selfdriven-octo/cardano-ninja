@@ -5,6 +5,7 @@
   "url": "https://www.cardano.ninja",
   "version": "2.1.0",
   "documentationUrl": "https://www.cardano.ninja/llms.txt",
+  "iconUrl": "https://www.cardano.ninja/icon-512.png",
   "provider": {
     "organization": "Cardano Ninja community project",
     "url": "https://www.cardano.ninja"
