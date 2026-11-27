@@ -1,0 +1,15 @@
+{
+  "about": "A phishing domain is tagged Cardano-related when its host contains any keyword. Every domain here already comes from a phishing blocklist, so a loose keyword only makes the Cardano list longer; it cannot flag a clean site. 'allow' hosts (and their subdomains) are never listed. Pull requests welcome.",
+  "keywords": [
+    "cardano", "eternl", "minswap", "yoroi", "vespr", "sundaeswap", "sundaedao", "hosky", "jpgstore", "jpg-store",
+    "liqwid", "wingriders", "daedalus", "adalite", "iagon", "dexhunter", "muesliswap", "adahandle", "taptools",
+    "lenfi", "snek", "typhon", "worldmobile", "lacewallet", "lace-wallet", "namiwallet", "nami-wallet", "gerowallet",
+    "indigoprotocol", "indigo-protocol", "geniusyield", "fluidtokens", "dripdropz", "tosidrop", "strikefinance",
+    "midnight", "glacierdrop", "glacier-drop"
+  ],
+  "allow": [
+    "cardano.org", "cardanofoundation.org", "iohk.io", "iog.io", "emurgo.io", "intersectmbo.org", "midnight.network",
+    "midnight.foundation", "eternl.io", "lace.io", "yoroi-wallet.com", "vespr.xyz", "typhonwallet.io", "daedaluswallet.io",
+    "sundae.fi", "worldmobile.io", "cardano.ninja", "cardanowallets.io", "cardanocube.io", "pool.pm", "cardanoscan.io"
+  ]
+}
